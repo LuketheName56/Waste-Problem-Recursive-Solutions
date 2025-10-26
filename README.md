@@ -1,0 +1,1 @@
+# The Waste Problem (x^2)
